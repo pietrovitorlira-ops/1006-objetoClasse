@@ -1,0 +1,5 @@
+OBJETO
+CLASSE
+
+
+this refencia o objeto
